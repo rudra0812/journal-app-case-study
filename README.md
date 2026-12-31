@@ -2,6 +2,8 @@
 
 A writing app with two ways to revisit the same entries. The calendar answers “What did I write that day?” The garden shows how a writing practice develops over time.
 
+![Three entries in seven days](docs/overview.svg)
+
 ## A week in Journal
 
 Illustrative journey with fictional entries. No personal journal text is included.
